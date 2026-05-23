@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "tree-sitter": "^0.21.1",
+    "tree-sitter-cpp": "^0.23.4",
+    "ws": "^8.20.0"
+  }
+}
