@@ -1,0 +1,84 @@
+/* src/index.css */
+/* Base reset — IDE-specific styles live in ide.css */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; scrollbar-width: none; -ms-overflow-style: none; }
+*::-webkit-scrollbar { display: none; }
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #010101;
+}
+
+
+@theme {
+  /* Futuristic Color Palette */
+  --color-neon-cyan: #00f3ff;
+  --color-matrix-green: #00ff41;
+  --color-deep-space: #0a0b10;
+  --color-slate-surface: #161b22;
+  
+  /* System Fonts */
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+}
+
+:root {
+  /* Default: Cyberpunk / Matrix */
+  --color-neon-cyan: #00f3ff;
+  --color-matrix-green: #00ff41;
+  --color-deep-space: #0a0b10;
+  --color-slate-surface: #161b22;
+  --color-text-main: #ffffff;
+}
+
+.theme-dracula {
+  /* Dracula Theme */
+  --color-neon-cyan: #bd93f9;
+  --color-matrix-green: #50fa7b;
+  --color-deep-space: #282a36;
+  --color-slate-surface: #44475a;
+  --color-text-main: #f8f8f2;
+}
+
+.theme-midnight {
+  /* Midnight Blue Theme */
+  --color-neon-cyan: #4cc9f0;
+  --color-matrix-green: #4361ee;
+  --color-deep-space: #0b0f19;
+  --color-slate-surface: #1a2235;
+  --color-text-main: #e2e8f0;
+}
+
+.theme-light {
+  /* VS Code Light Theme */
+  --color-neon-cyan: #007acc;
+  --color-matrix-green: #107c10;
+  --color-deep-space: #f3f3f3;
+  --color-slate-surface: #e5e5e5;
+  --color-text-main: #24292e;
+}
+
+:root {
+  background-color: var(--color-deep-space);
+  color: var(--color-text-main);
+  font-family: var(--font-mono);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Custom Scrollbar for that 'System Manifest' look */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-deep-space);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-slate-surface);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-neon-cyan);
+}
